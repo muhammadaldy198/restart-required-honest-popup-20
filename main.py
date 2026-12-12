@@ -1,5 +1,6 @@
 # SPDX-License-Identifier: MIT
 """The honest restart popup, exactly as written in THE_LINE below."""
+# spoken pass: say it once, flat, like a popup that does not care you copied it.
 
 import os
 
